@@ -199,6 +199,117 @@ const estudiantes = ['Juan', 'Carlos', 'Pipe'];
 
 estudiantes.forEach((estudiante, indice) => console.log(`${estudiante}, ${indice}`));
 
+
 const numeros = [2, 4, 6, 8, 10];
 
 numeros.forEach((numero) => console.log(numero * 2))
+
+
+const numeros1 = [3, 8, 12, 5, 20, 7, 15];
+
+numeros1.forEach((numeros1) => {
+    if (numeros1 > 10) {
+        console.log(numeros1);
+    }
+});
+
+
+const pares = [4, 9, 12, 15, 20, 7, 30];
+
+pares.forEach((pares) => {
+    if (pares % 2 === 0) {
+        console.log(pares);
+    }
+});
+
+
+const numeros2 = [5, 12, 8, 21, 30, 7, 16];
+
+numeros2.forEach((numeros2) => {
+    if (numeros2 % 2 === 0) {
+        console.log(`${numeros2} - Par`);        
+    }else {
+        console.log(`${numeros2} - Impar`);
+    }
+});
+
+// map() Es un metódo que permite recorrer un array, transformar cada elemento y devolver un nuevo array con los resultados.
+const numeros3 = [2, 4, 6];
+
+const dobles = numeros3.map((numero) => numero * 2);
+
+console.log(dobles);
+
+
+const precios = [100, 200, 300, 400];
+
+const preciosConIva = precios.map((precios) => precios * 1.19);
+
+console.log(preciosConIva);
+
+
+const temperaturas = [20, 25, 30, 35];
+
+const temperaturasF = temperaturas.map((temperatura) => {
+    return (temperatura * 1.8) + 32;
+});
+console.log(temperaturasF);
+
+const nombres = ['danny', 'carlos', 'juan', 'pipe'];
+
+// Implícito
+const nombresMayusculas = nombres.map(nombre => nombre.toUpperCase());
+
+console.log(nombresMayusculas);
+
+// Explícito
+const nombresMayusculas1 = nombres.map((nombre) => {
+    return nombre.toUpperCase();
+});
+
+console.log(nombresMayusculas1);
+
+
+const precios1 = [100, 200, 300, 400];
+ 
+const preciosConDescuento = precios1.map((precio) => {
+    return (precio * 0.90);
+});
+
+console.log(preciosConDescuento);
+
+
+const numeros4 = [3, 5, 8, 10, 12];
+
+const numerosAlCuadrado = numeros4.map((numero) => {
+    return (numero ** 2);
+});
+
+console.log(numerosAlCuadrado);
+
+const edades = [12, 15, 18, 20, 25];
+
+const edadesEnMeses = edades.map((edad) => {
+    return (edad * 12)
+});
+console.log(edadesEnMeses);
+
+
+// filter() Este método sirve para filtrar elementos de un array según una condición.
+
+const edades1 = [12, 15, 18, 20, 25];
+
+const mayores = edades1.filter((edad) => {
+    return edad >= 18;
+});
+
+console.log(mayores);
+
+
+const numeros5 = [3, 8, 10, 15, 20, 23, 30];
+
+const numerosPares = numeros5.filter((pares) => {
+    return pares % 2 === 0;
+});
+
+console.log(numerosPares);
